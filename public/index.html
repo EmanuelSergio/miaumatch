@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MiauMatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Login -->
+  <section id="login" class="tela">
+    <div class="login-box">
+      <div class="logo">🐾 MiauMatch</div>
+      <p>O Tinder dos gatos</p>
+      <form id="form-login">
+        <input id="username" placeholder="Seu nome de usuário" autocomplete="off" required />
+        <button type="submit">Entrar</button>
+      </form>
+      <p id="login-erro" class="erro"></p>
+    </div>
+  </section>
+
+  <!-- App -->
+  <section id="app" class="tela escondido">
+    <header>
+      <span class="logo">🐾 MiauMatch</span>
+      <span id="quem"></span>
+      <button id="sair" class="link">sair</button>
+    </header>
+
+    <main>
+      <!-- Descobrir -->
+      <div id="aba-descobrir" class="aba">
+        <div id="pilha" class="pilha"></div>
+        <div class="acoes">
+          <button class="btn-acao nope" data-tipo="dislike" title="Não (←)">✕</button>
+          <button class="btn-acao super" data-tipo="superlike" title="Super like (↑)">★</button>
+          <button class="btn-acao like" data-tipo="like" title="Like (→)">♥</button>
+        </div>
+      </div>
+
+      <!-- Matches -->
+      <div id="aba-matches" class="aba escondido">
+        <h2>Seus matches</h2>
+        <ul id="lista-matches" class="lista"></ul>
+      </div>
+
+      <!-- Chat -->
+      <div id="aba-chat" class="aba escondido">
+        <div class="chat-topo">
+          <button id="voltar" class="link">← voltar</button>
+          <img id="chat-foto" alt="" />
+          <strong id="chat-nome"></strong>
+        </div>
+        <div id="mensagens" class="mensagens"></div>
+        <form id="form-msg" class="form-msg">
+          <input id="texto" placeholder="Diga algo ao gato..." autocomplete="off" />
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+
+      <!-- Ranking -->
+      <div id="aba-ranking" class="aba escondido">
+        <h2>🏆 Gatos mais amados</h2>
+        <ol id="lista-ranking" class="lista ranking"></ol>
+      </div>
+
+      <!-- Perfil / estatísticas -->
+      <div id="aba-perfil" class="aba escondido">
+        <h2>Suas estatísticas</h2>
+        <div id="stats" class="stats"></div>
+      </div>
+    </main>
+
+    <nav>
+      <button data-aba="descobrir" class="ativo">🔥<span>Descobrir</span></button>
+      <button data-aba="matches">💬<span>Matches</span></button>
+      <button data-aba="ranking">🏆<span>Ranking</span></button>
+      <button data-aba="perfil">📊<span>Perfil</span></button>
+    </nav>
+  </section>
+
+  <!-- Modal de match -->
+  <div id="modal-match" class="modal escondido">
+    <div class="modal-box">
+      <h1>It's a Match! 😻</h1>
+      <img id="match-foto" alt="" />
+      <p id="match-texto"></p>
+      <button id="match-conversar">Mandar mensagem</button>
+      <button id="match-fechar" class="link">Continuar deslizando</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

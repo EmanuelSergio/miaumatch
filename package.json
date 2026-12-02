@@ -1,0 +1,16 @@
+{
+  "name": "miaumatch",
+  "version": "1.0.0",
+  "description": "Tinder de gatos com MongoDB e TheCatAPI",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db": "docker compose up -d"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  }
+}
