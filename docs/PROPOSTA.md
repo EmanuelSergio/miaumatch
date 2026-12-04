@@ -2,7 +2,7 @@
 
 **Projeto:** MiauMatch – um "Tinder" de gatos
 **Solução NoSQL:** MongoDB (banco orientado a documentos)
-**Integrantes:** _[Nome 1]_, _[Nome 2]_, _[Nome 3]_
+**Integrantes:** Emanuel Sergio Girardi e Gabriel Tormena Vargas
 
 ---
 
